@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>döndürgeç</title>
+     <link rel="icon" type="static/x-icon" href="/static/New Project.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .logo-container {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            text-align: center;
+        }
+        .logo-container img {
+            width: 70px;
+            border-radius: 10px;
+        }
+        .site-title {
+            margin-top: 6px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+        }
+        .main-card {
+            margin-top: 160px;
+        }
+    </style>
+</head>
+<body class="bg-dark text-light">
+
+<div class="logo-container">
+    <img src="/static/logo.jpg">
+    <div class="site-title">döndürgeç</div>
+</div>
+
+<div class="container main-card">
+    <div class="card bg-secondary p-4">
+        <h2 class="text-center mb-4">📘 PDF → EPUB</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+            <input class="form-control mb-3" type="file" name="pdf" required>
+            <input class="form-control mb-3" type="text" name="title" placeholder="Kitap adı" required>
+            <input class="form-control mb-3" type="text" name="author" placeholder="Yazar" required>
+            <input class="form-control mb-3" type="file" name="cover">
+            <button class="btn btn-dark w-100">🔄 Döndür</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
